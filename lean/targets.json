@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "e7a57bc2c5aaefdb7d17313272fc9bf2882702c5460e17f27f4a6dad25311d4d",
-      "source": {
-        "revision": "7a3a26730444da68fa4db32574aff38075128cbe",
-        "path": "README.md",
-        "sha256": "5c515521fd39d464b592ab21137da47d44547612196c1bc6c79317e3aea86b07",
-        "authors": [
-          "Jeff Danciger",
-          "Satyan Devadoss",
-          "Don Sheehy"
-        ],
-        "locator": "Problem 38, Partial and Related Results, refined numerical Steiner bound",
-        "prior_credit": "Danciger, Devadoss and Sheehy prove the sufficient two-point construction in Theorem 3 of the journal edition."
-      },
       "reading": {
         "en": {
           "statement": "Two planar point sets in general position with $n$ points each and the same number of hull vertices admit compatible triangulations after adding $k \\leq n/10 + 3$ Steiner points to each set.",
@@ -37,7 +23,45 @@
           "title": "兼容三角剖分的斯坦纳点数改进上界",
           "value": "该目标形式化允许添加外部点且顶点自由匹配时的点数保证。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Zero additional vertices are allowed. For a triangular input there is one nondegenerate face. The two-exterior-point construction falls within the budget for every permitted input size.",
+        "correspondence": {
+          "conclusion": "Two planar point sets in general position with $n$ points each and the same number of hull vertices admit compatible triangulations after adding $k \\le n/10 + 3$ Steiner points to each set.",
+          "correspondence": "The summands index the original and new vertices. The augmented bijection identifies the two face families. The natural inequality multiplies the rational count bound by ten.",
+          "definitions": "A mesh uses nondegenerate triangles whose union is the convex hull and whose intersections equal their shared faces. Its vertex map is injective and every label occurs.",
+          "hypotheses": "Each original set contains at least three points in general position. The vertex bijection is free on the two augmented point sets. Exterior Steiner points are allowed.",
+          "reviewer": "site-review-MKzHNUzGvbZx3tnOxxFLOP6bDVYkDnxWHRUAH25UVXw",
+          "scope": "The original problem entry supplies the count guarantee. The cited two-point construction permits exterior vertices and applies to all equal-sized inputs in the target.",
+          "source_statement": "Two planar point sets in general position with $n$ points each and the same number of hull vertices admit compatible triangulations after adding $k \\leq n/10 + 3$ Steiner points to each set."
+        },
+        "dependencies": "The target uses Mathlib convex hulls and finite cardinality. The written proof orders the inputs by height and adds a vertex on each side of each ordered chain.",
+        "domains": "Both original inputs are finite subsets of the real plane with the same cardinality. Lean labels them by Fin n.",
+        "evidence": {
+          "audit_sha256": "e8b45364a9bfdfee497a74855d94adb192781152d73b0a67fe7e9eea41ffa266",
+          "owner_pull_request": 1,
+          "proposal_sha256": "238e7d79783bcaca4fd651ef0181fa9caaaef44c5266b6050e872d3ef8c3334b"
+        },
+        "nonvacuity": "Any two noncollinear triples satisfy the original hypotheses. Their whole triangles give a common one-face triangulation with no new vertices.",
+        "preparer": "site-publication-7a3a26730444da68fa4db32574aff38075128cbe",
+        "reviewer": "site-review-MKzHNUzGvbZx3tnOxxFLOP6bDVYkDnxWHRUAH25UVXw",
+        "source_sha256": "5c515521fd39d464b592ab21137da47d44547612196c1bc6c79317e3aea86b07",
+        "target_digest": "e7a57bc2c5aaefdb7d17313272fc9bf2882702c5460e17f27f4a6dad25311d4d"
+      },
+      "source": {
+        "authors": [
+          "Jeff Danciger",
+          "Satyan Devadoss",
+          "Don Sheehy"
+        ],
+        "locator": "Problem 38, Partial and Related Results, refined numerical Steiner bound",
+        "path": "README.md",
+        "prior_credit": "Danciger, Devadoss and Sheehy prove the sufficient two-point construction in Theorem 3 of the journal edition.",
+        "revision": "7a3a26730444da68fa4db32574aff38075128cbe",
+        "sha256": "5c515521fd39d464b592ab21137da47d44547612196c1bc6c79317e3aea86b07"
+      },
+      "state": "ready",
+      "target_digest": "e7a57bc2c5aaefdb7d17313272fc9bf2882702c5460e17f27f4a6dad25311d4d"
     }
   }
 }
