@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Two exterior vertices satisfy the bound even at size three.",
+      "clause": "free",
+      "conclusion": "Multiplication by ten eliminates fractions exactly. This case does not require the previous interior restriction.",
+      "definitions": "All augmented vertices participate in the freely chosen bijection.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "The two general position sets have equal total sizes and equal boundary counts.",
+      "nonvacuity": "A convex polygon with all labels on its boundary admits a triangulation by a fan from one corner.",
+      "quantifiers": "The number of extra vertices is chosen for each pair and shared by both sets.",
+      "scope_and_credit": "The Open Problems Project records the refinement of the Steiner point bound and credits Jeff Danciger, Satyan Devadoss and Don Sheehy.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Two exterior vertices satisfy the bound even at size three.",
+      "clause": "added",
+      "conclusion": "Multiplication by ten eliminates fractions exactly. This case does not require the previous interior restriction.",
+      "definitions": "There is no boundary exclusion so the two exterior fan vertices are permitted.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "The two general position sets have equal total sizes and equal boundary counts.",
+      "nonvacuity": "A convex polygon with all labels on its boundary admits a triangulation by a fan from one corner.",
+      "quantifiers": "The number of extra vertices is chosen for each pair and shared by both sets.",
+      "scope_and_credit": "The Open Problems Project records the refinement of the Steiner point bound and credits Jeff Danciger, Satyan Devadoss and Don Sheehy.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Two exterior vertices satisfy the bound even at size three.",
+      "clause": "cost",
+      "conclusion": "Multiplication by ten eliminates fractions exactly. This case does not require the previous interior restriction.",
+      "definitions": "Ten times the added count is bounded by the original size plus thirty.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "The two general position sets have equal total sizes and equal boundary counts.",
+      "nonvacuity": "A convex polygon with all labels on its boundary admits a triangulation by a fan from one corner.",
+      "quantifiers": "The number of extra vertices is chosen for each pair and shared by both sets.",
+      "scope_and_credit": "The Open Problems Project records the refinement of the Steiner point bound and credits Jeff Danciger, Satyan Devadoss and Don Sheehy.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Two exterior vertices satisfy the bound even at size three.",
+      "clause": "compatibility",
+      "conclusion": "Multiplication by ten eliminates fractions exactly. This case does not require the previous interior restriction.",
+      "definitions": "The common triangulation covers the two enlarged convex hulls separately.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "The two general position sets have equal total sizes and equal boundary counts.",
+      "nonvacuity": "A convex polygon with all labels on its boundary admits a triangulation by a fan from one corner.",
+      "quantifiers": "The number of extra vertices is chosen for each pair and shared by both sets.",
+      "scope_and_credit": "The Open Problems Project records the refinement of the Steiner point bound and credits Jeff Danciger, Satyan Devadoss and Don Sheehy.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "238e7d79783bcaca4fd651ef0181fa9caaaef44c5266b6050e872d3ef8c3334b",
+  "repository": "lean4human/L4H-20261216-112701-BA62-RefinedSteinerPointCountForCompatibleTriangulations",
+  "reviewer_operation": "site-review-MKzHNUzGvbZx3tnOxxFLOP6bDVYkDnxWHRUAH25UVXw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Corollary 13 of Danciger, Devadoss and Sheehy states the quoted count. Their journal Theorem 3 permits two exterior additions, already sufficient for this bound. Multiplication by ten eliminates fractions exactly. This case does not require the previous interior restriction.",
+  "source_digest": "5c515521fd39d464b592ab21137da47d44547612196c1bc6c79317e3aea86b07",
+  "target_id": "proposition"
+}
