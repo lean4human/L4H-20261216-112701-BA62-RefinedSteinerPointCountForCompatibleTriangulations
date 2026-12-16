@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-112701-BA62-RefinedSteinerPointCountForCompatibleTriangulations",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "e7a57bc2c5aaefdb7d17313272fc9bf2882702c5460e17f27f4a6dad25311d4d",
+      "source": {
+        "revision": "7a3a26730444da68fa4db32574aff38075128cbe",
+        "path": "README.md",
+        "sha256": "5c515521fd39d464b592ab21137da47d44547612196c1bc6c79317e3aea86b07",
+        "authors": [
+          "Jeff Danciger",
+          "Satyan Devadoss",
+          "Don Sheehy"
+        ],
+        "locator": "Problem 38, Partial and Related Results, refined numerical Steiner bound",
+        "prior_credit": "Danciger, Devadoss and Sheehy prove the sufficient two-point construction in Theorem 3 of the journal edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "Two planar point sets in general position with $n$ points each and the same number of hull vertices admit compatible triangulations after adding $k \\leq n/10 + 3$ Steiner points to each set.",
+          "title": "Refined Steiner point count for compatible triangulations",
+          "value": "The target formalizes the numerical guarantee with exterior points and free vertex matching."
+        },
+        "zh": {
+          "statement": "两组平面一般位置点集各有 $n$ 个点，且凸包顶点数相同。每组添加 $k \\leq n/10 + 3$ 个斯坦纳点后，可得到兼容三角剖分。",
+          "title": "兼容三角剖分的斯坦纳点数改进上界",
+          "value": "该目标形式化允许添加外部点且顶点自由匹配时的点数保证。"
+        }
+      }
+    }
+  }
 }
